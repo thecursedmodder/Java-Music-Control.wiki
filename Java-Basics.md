@@ -4,4 +4,6 @@ Java is an object-based coding language. Basically, objects are multiple copies 
 
 # **Java Syntax**
 
-Syntax is essentially the rules of the language and how things must be done. For creating your triggers, you don't need to know more than what is listed in this Wiki. Check out [this page](https://www.w3schools.com/java/java_syntax.asp) for basic syntax. 
+Syntax is essentially the rules of the language and how things must be done. For creating your triggers, you don't need to know more than what is listed in this Wiki. Check out [this page](https://www.w3schools.com/java/java_syntax.asp) for basic syntax. There are some keywords you are going to see often, these consist of public, protected, private, static, void. 
+Public: the field can be accessed from outside of the class
+Protected: 
