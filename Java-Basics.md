@@ -1,11 +1,35 @@
 # **Java Objects**
 
-Java is an object-based coding language. Basically, objects are multiple copies of the same code that are independent of each other. For example, when you spawn a zombie in Minecraft, it puts it into a list, which is a collection of Triggers. So, every time you summon a new zombie, it creates an instance of Zombie.class. Each instance can have different variable values, like health on one zombie could be 15 while the other is at 20. However, other mobs extend Zombie.class; this allows their code to be modified. The Husk, Drowned, and Zombie Villager all extend the zombie class. What's nice about that is they can still be entered in a Zombie list. Essentially, for JMT, you extend the TriggerBase class and add your custom trigger to a list.
+Java is an object-based coding language. Essentially, objects are multiple instances of the same code that are independent of each other. For example, when you spawn a zombie in Minecraft, it puts it into a list, which is a collection of Objects that is exclusive to its class type. So, every time you summon a new zombie, it creates an instance of the Zombie class. Each instance can have different variable values. For example, health in one Zombie could be 15 while the other is at 20. However, other mobs extend the Zombie class; this allows their code to be modified. The Husk, Drowned, and Zombie Villager all extend the Zombie class. What's nice about that is they can still be entered in a Zombie list. Essentially, for JMT, you extend the TriggerBase class and add your custom trigger to a list.
 
 # **Java Syntax**
 
-Syntax is essentially the rules of the language and how things must be done. For creating your triggers, you don't need to know more than what is listed in this Wiki. Check out [this page](https://www.w3schools.com/java/java_syntax.asp) for basic syntax. There are some keywords you are going to see often, these consist of public, protected, private, static, void. 
+Syntax is essentially the rules of the language and how things must be done. Check out [this page](https://www.w3schools.com/java/java_syntax.asp) for basic syntax. 
+There are some keywords you are going to see often, these consist of public, protected, private, static, and volatile  
 
-Public: the field can be accessed from outside of the class
+**public**: the field can be accessed from outside of the class.
 
-Protected: 
+**protected**: the field can be accessed by other classes by extending the class it's located in.
+
+**private**: the field can only be accessed by the class.
+
+**static**: the field can be accessed from anywhere at any time.
+
+When variables are not static, they become part of the object, but static variables will be shared across all instances of an object. As for volatile, it doesn't affect your ability to create triggers, so we will not cover them; for details, look [here](https://www.geeksforgeeks.org/java/volatile-keyword-in-java/). 
+
+# **Code Breakdown**
+
+<img width="724" height="424" alt="Example" src="https://github.com/user-attachments/assets/24f6717f-2e44-43ed-9943-e5c498fac696" />
+
+1: The package at the top of the screen indicates where this class is located in a file tree; it's not something you will need to do manually with IntelliJ.
+
+2: The import statements are also done automatically; more on IntelliJ in the next section. 
+
+3: Now we see it's the start of a class, and that it can be accessed anywhere because it is public. It also extends TriggerBase, which you can middle-click on with IntelliJ
+
+4: This is a constructor; every time it is called, it creates a new instance of the class.
+
+5: In the constructor, we see the super() with all the values inside it. Since we have extended a class, we are just giving the extended class the variables for its constructor
+
+This is the super constructor.
+<img width="1201" height="534" alt="image" src="https://github.com/user-attachments/assets/749beead-4e62-4f3d-974e-8b1a1ce88d65" />
