@@ -1,3 +1,11 @@
+# **SetUp**
+
+First, you need to change the origin variable to your mod constructor class, `JavaTriggers.origin = YourClass.class;`
+
+## **Debug Gui**
+JMT has a built-in debug window that allows you to watch triggers and any variables in real time. First, you need to change [this boolean](https://github.com/thecursedmodder/Java-Music-Triggers/blob/cf862c5d69e18f2348cfc8e933adc608a5ba0abb/src/main/java/net/cursedmodder/javatriggers/JavaTriggers.java#L26) to true. That should be done first thing in your mod constructor's `JavaTriggers.TriggerDebugScreen = true`. 
+
+
 # **Basic Trigger**
 
 Creating your first trigger is as simple as creating a class file and extending [TriggerBase](https://github.com/thecursedmodder/Java-Music-Triggers/blob/main/src/main/java/net/cursedmodder/javatriggers/triggers/base/TriggerBase.java). Now, you must create your constructor; I recommend the one shown. As for songs, we will go into more detail later. Next, you **NEED TO** override the canPlay method. In the return statement, you must include super.canPlay(), it handles other logic, such as whether any songs can play. Now this is where it gets fun, you can put almost any combination of booleans in this return statement. For example, you could have the player be below 10 health, in the ocean, underwater, at night, and then the trigger would play only if all are applicable. Check out all of [ClientContext](https://github.com/thecursedmodder/Java-Music-Triggers/blob/main/src/main/java/net/cursedmodder/javatriggers/util/ClientContext.java).
