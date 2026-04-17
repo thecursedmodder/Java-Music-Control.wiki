@@ -31,5 +31,11 @@ When variables are not static, they become part of the object, but static variab
 
 5: In the constructor, we see the super() with all the values inside it. Since we have extended a class, we are just giving the extended class the variables for its constructor
 
+6: This is accessing DebugUI, then calling the watch method. The watch method is a void, so it doesn't return any values; it adds values to a watch list under the category of this.getClass() and assigns them a name ("state"). The value it's monitoring is the status of the trigger using a Lambda expression, which returns the value of the method. More details about Lambda's [here](https://www.w3schools.com/java/java_lambda.asp).
+
+7: We are setting a boolean here to true. It doesn't look like it's defined in the class because it is in the superclass. See the very last image below for the superclass.
+
+
+
 This is the super constructor.
 <img width="1201" height="534" alt="image" src="https://github.com/user-attachments/assets/749beead-4e62-4f3d-974e-8b1a1ce88d65" />
