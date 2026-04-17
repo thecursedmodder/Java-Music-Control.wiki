@@ -10,9 +10,24 @@ Basic songs can be attached to any triggers in their constructors. You can also 
 
 <img width="660" height="67" alt="image" src="https://github.com/user-attachments/assets/06cd3098-5fdd-4c41-a91b-17217c45e445" />
 
-You will see multiple methods for accessing the stats; they all return the Song object, so it makes registering songs fairly easy.
+You will see multiple methods for changing the stats; they all return the Song object, so it makes registering songs fairly easy.
 <img width="886" height="73" alt="image" src="https://github.com/user-attachments/assets/ab7b7444-49f3-4156-969f-2b8b6fd184af" />
 
-## **Layered Song**
+# **Layered Song**
+
+So many possibilities! Your imagination is the limit. Creating layered songs is quite a bit harder, since you need to create music or source songs from other games that are intended for this type of playback. However, it immerses the player in the game so much more if done right.
+
+Each layer has its own playing condition and ID. And every layer is called a LayerCondition; it's made of the song name (should be the same name as your main song), file type, and playCondition, which is a lambda expression. For each layer, you can set a fade-in, fade-out, and volume (0-1.2).
+<img width="1270" height="130" alt="image" src="https://github.com/user-attachments/assets/00aa1e2a-8e1a-4fd4-afa5-cdc4baad5329" />
+
+In the resources folder, layered songs will look like this. We have the main melody "lurkers.mp3" and each layer "lurkers_layer1-4". The layers of a song are automatically signed _layer after the name, along with their ID. These can replace BasicSong in all triggers without any problems.
+
+<img width="182" height="106" alt="image" src="https://github.com/user-attachments/assets/c371b756-afb3-467b-b61b-c98c9384603f" />
+
+I'll have a dedicated section on how to mix layered songs.
+ 
+
+
+
 
 
