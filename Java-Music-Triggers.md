@@ -10,6 +10,7 @@ Basic songs can be attached to any triggers in their constructors. You can also 
 
 <img width="660" height="67" alt="image" src="https://github.com/user-attachments/assets/06cd3098-5fdd-4c41-a91b-17217c45e445" />
 
+
 You will see multiple methods for changing the stats; they all return the Song object, so it makes registering songs fairly easy.
 <img width="886" height="73" alt="image" src="https://github.com/user-attachments/assets/ab7b7444-49f3-4156-969f-2b8b6fd184af" />
 
@@ -25,6 +26,12 @@ In the resources folder, layered songs will look like this. We have the main mel
 <img width="182" height="106" alt="image" src="https://github.com/user-attachments/assets/c371b756-afb3-467b-b61b-c98c9384603f" />
 
 I'll have a dedicated section on how to mix layered songs.
+
+
+# **Advanced Theory**
+**This is a section for the advanced modders!**
+
+There are so many possibilities, so I want to cover some ideas and what variables you can change throughout the game. First off, you may have noticed that most of the variables are public, and almost none are final. You can change things like fade-in/out time or canSongPlay. You can tie these into values relating to the progression of the player, and other mods that are events that occur, or even things like time on a computer. You can essentially have all the control over the game's music system now. 
  
 
 
