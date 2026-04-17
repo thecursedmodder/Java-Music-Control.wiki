@@ -5,3 +5,14 @@ Creating your first trigger is as simple as creating a class file and extending 
 <img width="699" height="221" alt="image" src="https://github.com/user-attachments/assets/2394b3fc-2c8d-41e2-903e-85d6623efb3c" />
 
 # **Basic Song**
+
+Basic songs can be attached to any triggers in their constructors. You can also set values like fade-in, fade-out, volume, and start time.
+
+<img width="660" height="67" alt="image" src="https://github.com/user-attachments/assets/06cd3098-5fdd-4c41-a91b-17217c45e445" />
+
+You will see multiple methods for accessing the stats; they all return the Song object, so it makes registering songs fairly easy.
+<img width="886" height="73" alt="image" src="https://github.com/user-attachments/assets/ab7b7444-49f3-4156-969f-2b8b6fd184af" />
+
+## **Layered Song**
+
+
