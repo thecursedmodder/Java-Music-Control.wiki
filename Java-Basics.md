@@ -1,3 +1,9 @@
+# **Tutorial**
+I recommend watching some Java tutorials; while they aren't strictly necessary for JMT, they'll help you understand everything better and create better triggers.
+https://www.youtube.com/watch?v=G1ifRRtJm7w&list=PLKGarocXCE1Egp6soRNlflWJWc44sau40
+
+Also, don't be afraid to ask an AI what something is! AI only becomes a problem when you don't understand what the code it spits out is doing.
+
 # **Java Objects**
 
 Java is an object-based coding language. Essentially, objects are multiple instances of the same code that are independent of each other. For example, when you spawn a zombie in Minecraft, it puts it into a list, which is a collection of Objects that is exclusive to its class type. So, every time you summon a new zombie, it creates an instance of the Zombie class. Each instance can have different variable values. For example, health in one Zombie could be 15 while the other is at 20. However, other mobs extend the Zombie class; this allows their code to be modified. The Husk, Drowned, and Zombie Villager all extend the Zombie class. What's nice about that is they can still be entered in a Zombie list. Essentially, for JMT, you extend the TriggerBase class and add your custom trigger to a list.
