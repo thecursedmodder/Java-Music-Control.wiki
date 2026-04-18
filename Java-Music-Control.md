@@ -29,7 +29,7 @@ So many possibilities! Your imagination is the limit. Creating layered songs is 
 Each layer has its own playing condition and ID. And every layer is called a LayerCondition; it's made of the song name (should be the same name as your main song), file type, and playCondition, which is a lambda expression. For each layer, you can set a fade-in, fade-out, and volume (0-1.2).
 <img width="1270" height="130" alt="image" src="https://github.com/user-attachments/assets/00aa1e2a-8e1a-4fd4-afa5-cdc4baad5329" />
 
-In the resources folder, layered songs will look like this. We have the main melody "lurkers.mp3" and each layer "lurkers_layer1-4". The layers of a song are automatically signed _layer after the name, along with their ID. These can replace BasicSong in all triggers without any problems.
+In the resources folder, layered songs will look like this. We have the main melody "lurkers.mp3" and each layer "lurkers_layer1-4". The layers of a song are automatically assigned _layer after the name (song name + _layer + ID + fileType), along with their ID. These can replace BasicSong in all triggers without any problems.
 
 <img width="182" height="106" alt="image" src="https://github.com/user-attachments/assets/c371b756-afb3-467b-b61b-c98c9384603f" />
 
