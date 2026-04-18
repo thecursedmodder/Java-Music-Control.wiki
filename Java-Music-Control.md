@@ -3,7 +3,7 @@
 First, you need to change the [origin variable](https://github.com/thecursedmodder/Java-Music-Triggers/blob/53455bf96c73e41f0ed2511d07bcbc5c04a08c2c/src/main/java/net/cursedmodder/javatriggers/JavaTriggers.java#L30) to your mod constructor class, `JavaTriggers.origin = YourClass.class;`
 
 ## **Debug Gui**
-JMT has a built-in debug window that allows you to watch triggers and any variables in real time. First, you need to change [this boolean](https://github.com/thecursedmodder/Java-Music-Triggers/blob/cf862c5d69e18f2348cfc8e933adc608a5ba0abb/src/main/java/net/cursedmodder/javatriggers/JavaTriggers.java#L26) to true. That should be done first thing in your mod constructor's `JavaTriggers.TriggerDebugScreen = true`. 
+JMC has a built-in debug window that allows you to watch triggers and any variables in real time. First, you need to change [this boolean](https://github.com/thecursedmodder/Java-Music-Triggers/blob/cf862c5d69e18f2348cfc8e933adc608a5ba0abb/src/main/java/net/cursedmodder/javatriggers/JavaTriggers.java#L26) to true. That should be done first thing in your mod constructor's `JavaTriggers.TriggerDebugScreen = true`. 
 
 
 # **Basic Trigger**
