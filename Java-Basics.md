@@ -47,5 +47,5 @@ When variables are not **static**, they become part of the object, but **static*
 
 10: When the method is called, we return if the **isDeadOrDying** and the original code for the **canPlay** method before we overrode it. If one of the values is false, it returns as false. [This page](https://www.w3schools.com/java/java_operators_logical.asp) will be a great help for logic.
 
-This is the super constructor.
+This is the super class.
 <img width="1201" height="534" alt="image" src="https://github.com/user-attachments/assets/749beead-4e62-4f3d-974e-8b1a1ce88d65" />
